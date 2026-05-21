@@ -1,0 +1,163 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body { font-family: Arial, sans-serif; background: #f0f2f5; }
+
+.app { min-height: 100vh; }
+
+/* HEADER */
+.header {
+  background: #2c3e50;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.header h1 { font-size: 24px; }
+.nav-btn {
+  background: transparent;
+  color: white;
+  border: 2px solid white;
+  padding: 8px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-left: 10px;
+  font-size: 14px;
+}
+.nav-btn.active { background: white; color: #2c3e50; font-weight: bold; }
+
+/* LAYOUT KASIR */
+.kasir-layout {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* PRODUK */
+.product-section { flex: 2; }
+.product-section h2 { margin-bottom: 15px; color: #2c3e50; }
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+.product-card {
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  transition: transform 0.2s;
+  text-align: center;
+}
+.product-card:hover { transform: translateY(-3px); box-shadow: 0 4px 15px rgba(0,0,0,0.15); }
+.product-name { font-weight: bold; font-size: 16px; margin-bottom: 8px; }
+.product-price { color: #27ae60; font-size: 15px; margin-bottom: 5px; }
+.product-stock { color: #888; font-size: 12px; margin-bottom: 10px; }
+.btn-add {
+  background: #3498db;
+  color: white;
+  border: none;
+  padding: 6px 15px;
+  border-radius: 15px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+/* KERANJANG */
+.cart-section {
+  flex: 1;
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  height: fit-content;
+  position: sticky;
+  top: 20px;
+}
+.cart-section h2 { margin-bottom: 15px; color: #2c3e50; }
+.empty-cart { color: #aaa; text-align: center; padding: 20px; }
+.cart-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #f0f0f0;
+  gap: 10px;
+}
+.cart-item-name { flex: 1; font-size: 14px; }
+.cart-item-controls { display: flex; align-items: center; gap: 8px; }
+.cart-item-controls button {
+  width: 25px; height: 25px;
+  border: none;
+  background: #e0e0e0;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+}
+.cart-item-price { font-size: 13px; color: #27ae60; font-weight: bold; }
+.cart-total {
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 2px solid #2c3e50;
+  font-size: 18px;
+  text-align: right;
+  color: #2c3e50;
+}
+
+/* BAYAR */
+.bayar-section { margin-top: 20px; }
+.bayar-section label { display: block; margin-bottom: 5px; font-weight: bold; }
+.bayar-section input {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+.kembalian { color: #27ae60; font-weight: bold; margin-bottom: 10px; font-size: 15px; }
+.btn-bayar {
+  width: 100%;
+  padding: 12px;
+  background: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.btn-bayar:hover { background: #219a52; }
+
+/* RIWAYAT */
+.riwayat-section { padding: 20px; max-width: 800px; margin: 0 auto; }
+.riwayat-section h2 { margin-bottom: 20px; color: #2c3e50; }
+.transaksi-card {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.transaksi-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #eee;
+}
+.transaksi-item { padding: 5px 0; color: #555; font-size: 14px; }
+.transaksi-footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #eee;
+  font-weight: bold;
+  color: #2c3e50;
+  font-size: 14px;
+}
